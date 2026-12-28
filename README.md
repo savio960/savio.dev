@@ -14,8 +14,6 @@ Gosto de tirar ideias do papel — seja um script em Python para eliminar trabal
 | **[Monitor de Nível de Caixa d'Água](./automacao-caixa-dagua)** | Protótipo de monitoramento automático de nível de água utilizando chaves-boia e microcontrolador para alertas locais e controle do sistema doméstico. | `Arduino` `ESP8266` `IoT` |
 | **[Garimpo Certo](./garimpo-certo)** | Vitrine estática hospedada no GitHub para curadoria e divulgação organizada de produtos de marketplaces. | `HTML` `CSS` `GitHub Pages` |
 
-> *Obs.: assim que subir cada repositório, basta trocar os links `./nome-do-repo` pelo nome exato do seu repositório.*
-
 ---
 
 ### 🛠️ Tecnologias e ferramentas
