@@ -11,7 +11,6 @@ Gosto de tirar ideias do papel — seja um script em Python para eliminar trabal
 | Projeto | O que resolve | Tecnologias |
 | :--- | :--- | :--- |
 | **[Digitador Automático de Áudio](./ditado-ingles)** | Captura e transcreve áudio reproduzido no Windows diretamente em campos de texto (sem salvar ou enviar arquivos), usando modelo local `faster-whisper`. Criado para agilizar exercícios de ditado em inglês. | `Python` `faster-whisper` `Automação` |
-| **[Nexo Studio 3D — Storefront](./nexo-studio-3d)** | Loja vitrine para estúdio de impressão 3D com catálogo, prazos, avaliações com foto e simulador de orçamento STL (cálculo de filamento, tempo e preço por dimensão/material). | `HTML` `Tailwind CSS` `JavaScript` |
 | **[Monitor de Nível de Caixa d'Água](./automacao-caixa-dagua)** | Protótipo de monitoramento automático de nível de água utilizando chaves-boia e microcontrolador para alertas locais e controle do sistema doméstico. | `Arduino` `ESP8266` `IoT` |
 | **[Garimpo Certo](./garimpo-certo)** | Vitrine estática hospedada no GitHub para curadoria e divulgação organizada de produtos de marketplaces. | `HTML` `CSS` `GitHub Pages` |
 
